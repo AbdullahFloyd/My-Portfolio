@@ -20,7 +20,7 @@ body{
   color: black;
 }
 
-a img:not(#iconic):hover {
+a img:not(.lightbox img):hover {
 transform: scale(95%);
 }
 
