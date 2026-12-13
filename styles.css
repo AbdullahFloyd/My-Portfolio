@@ -20,6 +20,10 @@ body{
   color: black;
 }
 
+a img:not(#iconic):hover {
+transform: scale(95%);
+}
+
 
 
 #textParagraph{
